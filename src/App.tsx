@@ -19,5 +19,7 @@ function App(){
       </Button>
 
     </main>
-  )
+  );
 }
+
+export default App;
