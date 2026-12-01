@@ -1,0 +1,32 @@
+.CreateTicketButton.MuiButton-root {
+  background-color: rgb(10, 210, 210);
+  border-radius: 180px;
+  text-transform: none;
+  padding: 20px 120px;
+}
+
+.CreateTicketButton.MuiButton-root:hover {
+  background-color: #ffbb00 ;
+}
+
+.ExistingTicketButton.MuiButton-root {
+  background-color: rgb(255, 255, 255);
+  border-radius: 180px;
+  text-transform: none;
+  padding: 20px 120px;
+}
+
+.ExistingTicketButton.MuiButton-root:hover {
+  background-color: rgb(255, 251, 243) ;
+  color:darkorange ;
+  border-color: rgb(255, 170, 0); 
+}
+
+.OrgName.MuiTypography-root{
+  color:rgb(10, 210, 210)
+}
+
+.OrgName.MuiTypography-root:active {
+  color:#ffbb00
+  
+}
