@@ -1,4 +1,3 @@
-
 interface FooterProps {
     orgname: string;
     copyright: string;

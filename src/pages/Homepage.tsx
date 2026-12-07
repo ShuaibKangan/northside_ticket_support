@@ -1,32 +1,51 @@
-import './Homepage.css';
+import './HomePage.css'
 import * as Mui from '@mui/material';
-import * as Reactor from 'react-router';
+import { Link, useNavigate } from 'react-router';
 
-function Homepage() {
 
-  const organisationName: string = "Northside Training Center";
+interface Ticket {
+  id: number;
+  issue: string;
+}
+
+
+function HomePage(){
+
+  const createTicketLink: string = "/tickets/create";
+  const navigate = useNavigate();
+  const tickets: Ticket[] = [
+    { id: 1, issue: 'Computer not turning on' },
+    { id: 2, issue: 'Software installation request' },
+    { id: 3, issue: 'Network connectivity issues' },
+  ];
 
   return (
-    <main>
-      <Mui.Typography className="OrgName" variant="h4" component="h1">
-    {organisationName}
-      </Mui.Typography>
+    <>
 
-      <Mui.Typography variant="h5" component="h2">
-        I.T Support Tickets
-      </Mui.Typography>
-
-      <Mui.Button
-        className="CreateTicketButton" variant="contained" component={Reactor.Link} to="/create-ticket">
-        Create New Ticket
+      <Mui.Button 
+        className = "CreateNewTicket" 
+        variant = "contained" 
+        component={Link}
+        to={createTicketLink}> 
       </Mui.Button>
 
-      <Mui.Button
-        className="ExistingTicketButton" variant="outlined" component={Reactor.Link} to="/existing-tickets">
-        Existing Tickets
-      </Mui.Button>
-    </main>
+      <Mui.TextField 
+      select 
+      label="Existing support Tickets" 
+      defaultValue=""
+      onChange={(event) => 
+        navigate(`/tickets/${event.target.value}`)}
+      >
+
+        {tickets.map((ticket) => (
+          <Mui.MenuItem key={ticket.id} value={ticket.id}> 
+          #{ticket.id} - {ticket.issue}
+          </Mui.MenuItem> 
+        ))}
+        
+      </Mui.TextField>
+    </>
   );
 }
 
-export default Homepage;
+export default HomePage;
