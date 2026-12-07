@@ -27,6 +27,56 @@
 }
 
 .OrgName.MuiTypography-root:active {
-  color:#ffbb00
+  color:#ffbb00;
   
 }
+
+.homeheader {
+  position: relative;
+  background: linear-gradient(135deg, #5918ff , #ffd506, #ff0000, #01bbff);
+  color:aliceblue;
+  padding: 40px 40px 35px;
+} 
+
+.homeheader::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;  
+  height: 15px;
+  width: 100%; 
+
+  background: repeating-linear-gradient(
+    145deg,
+   #000000 0px 26px ,
+   #ffffff 0px 52px
+   );
+
+   background-size: 90.66px 100%;
+   animation: movingstripes 2s linear infinite;
+}
+
+@keyframes movingstripes {
+  from {
+    background-position: 0px 0px;
+  }
+
+  to {
+    background-position: 90.66px 0px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .homeheader::after {
+    animation: none;
+  }
+}
+
+.Footer {
+  background-color: white;
+  color: black;
+  padding: 20px;
+  text-align: center;
+  border-top: 1px solid #ccc;
+}
+

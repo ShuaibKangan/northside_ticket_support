@@ -9,5 +9,5 @@ body {
 }
 
 #root {
-  min-height: auto;
+  min-height: 100vh;
 }
