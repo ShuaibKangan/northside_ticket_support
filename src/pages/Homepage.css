@@ -1,12 +1,13 @@
-.CreateNewTicket{
+.CreateNewTicket.MuiButton-root {
   background-color: #ffa407;
-  border: 2px solid #000000;
+  border: 1px solid #000000;
   color: white;
-  padding: 20px 40px;
-  border-radius: 120px;
+  padding: 20px;
+  margin: 10px;
+  width: 400px;
+  border-radius: 30px;
   text-align: center;
   text-decoration: none;
-  display: inline-block;
   font-size: 16px;
   box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
   cursor: pointer;
@@ -14,9 +15,21 @@
 
 }
 
-.createNewTicket:hover {
+.CreateNewTicket.MuiButton-root:hover {
   background-color: #16fde6;
   color: black;
   box-shadow: 0 12px 24px 0 rgba(0,0,0,0.3);
 }
 
+.ExistingTickets.MuiTextField-root {
+  width: 300px;
+  margin: 10px;
+}
+
+.HomePage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  padding: 50px;
+}

@@ -20,31 +20,27 @@ function HomePage(){
   ];
 
   return (
-    <>
+    <div className="HomePage" >
 
       <Mui.Button 
         className = "CreateNewTicket" 
         variant = "contained" 
         component={Link}
         to={createTicketLink}> 
+        create new support ticket
       </Mui.Button>
 
-      <Mui.TextField 
-      select 
-      label="Existing support Tickets" 
-      defaultValue=""
-      onChange={(event) => 
-        navigate(`/tickets/${event.target.value}`)}
-      >
+      <Mui.TextField className="ExistingTickets" select label="Existing support Tickets"  defaultValue=""
+      onChange={(event) => navigate(`/tickets/${event.target.value}`)}>
 
-        {tickets.map((ticket) => (
-          <Mui.MenuItem key={ticket.id} value={ticket.id}> 
-          #{ticket.id} - {ticket.issue}
-          </Mui.MenuItem> 
-        ))}
+      {tickets.map((ticket) => (
+        <Mui.MenuItem key={ticket.id} value={ticket.id}> 
+        #{ticket.id} - {ticket.issue}
+        </Mui.MenuItem> 
+      ))}
         
       </Mui.TextField>
-    </>
+    </div>
   );
 }
 

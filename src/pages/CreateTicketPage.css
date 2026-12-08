@@ -1,0 +1,21 @@
+.CreateTicketPage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  padding: 50px 20px;
+}
+
+.TicketInputFirstName,
+.TicketInputLastName,
+.TicketInputDepartment,
+.TicketInputEmail,
+.TicketInputIssueType {
+  width: 35%;
+  margin: 10px;
+}
+
+.TicketInputIssue {
+  width: 70%;
+  margin: 10px;
+}

@@ -7,7 +7,6 @@ interface HeaderProps {
 
 function Header(props: HeaderProps) {
     return (
-        <>
             <header className="homeheader">
                 <Mui.Typography variant="h4" component="h1">
                     {props.title}
@@ -17,7 +16,6 @@ function Header(props: HeaderProps) {
                     {props.subtitle}
                 </Mui.Typography>
             </header>
-        </>
     );
 }
 
