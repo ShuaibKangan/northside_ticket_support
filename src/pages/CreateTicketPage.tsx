@@ -174,7 +174,7 @@ function CreateTicketPage() {
 
       <Mui.TextField
         className="TicketInputFirstName"
-        label="Name"
+        label="Employee Name"
         value={firstName}
         onChange={(event) => setFirstName(event.target.value)}
         variant="outlined"

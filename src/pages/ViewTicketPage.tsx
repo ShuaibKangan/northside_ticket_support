@@ -169,7 +169,7 @@ function ViewTicketPage() {
             <Mui.Divider />
 
             <Mui.Typography>
-              <strong>Name:</strong> {employee.employee_name}
+              <strong>Employee Name:</strong> {employee.employee_name}
             </Mui.Typography>
 
             <Mui.Typography>

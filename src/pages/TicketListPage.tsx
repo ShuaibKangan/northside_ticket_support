@@ -159,7 +159,7 @@ function TicketListPage() {
         />
 
         <Mui.Typography>
-          <strong>Name:</strong> {ticket.employeeName}
+          <strong>Employee Name:</strong> {ticket.employeeName}
         </Mui.Typography>
 
         <Mui.Typography>
@@ -196,7 +196,7 @@ function TicketListPage() {
       <Mui.TextField
         className="TicketSearch"
         label="Search Support Tickets"
-        placeholder="Name, department, reference or issue"
+        placeholder="Employee Name, department, reference or issue"
         value={search}
         onChange={(event) => setSearch(event.target.value)}
         variant="outlined"

@@ -207,7 +207,7 @@ function EditTicketPage() {
 
           <Mui.TextField
             className="EditTicketInput"
-            label="Name"
+            label="Employee Name"
             value={employee.employee_name}
             disabled
           />
