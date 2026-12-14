@@ -1,0 +1,22 @@
+.EditTicketPage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  padding: 50px 20px;
+}
+
+.EditTicketInput.MuiTextField-root {
+  width: 100%;
+  max-width: 450px;
+}
+
+.EditTicketIssue.MuiTextField-root {
+  width: 100%;
+  max-width: 900px;
+}
+
+.EditTicketPage .MuiButton-root {
+  min-width: 200px;
+  padding: 12px 20px;
+}

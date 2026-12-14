@@ -1,0 +1,30 @@
+.ViewTicketPage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  padding: 50px 20px;
+}
+
+.TicketDetails.MuiPaper-root {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  max-width: 800px;
+  padding: 30px;
+  box-sizing: border-box;
+  border-radius: 15px;
+}
+
+.TicketDescription {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.TicketActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
