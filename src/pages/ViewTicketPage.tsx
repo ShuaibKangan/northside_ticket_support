@@ -79,8 +79,8 @@ function ViewTicketPage() {
 
         setErrorMessage(
           error &&
-          typeof error === 'object' &&
-          'message' in error
+            typeof error === 'object' &&
+            'message' in error
             ? String(error.message)
             : "Unable to retrieve support ticket."
         );
@@ -124,8 +124,8 @@ function ViewTicketPage() {
 
       setErrorMessage(
         error &&
-        typeof error === 'object' &&
-        'message' in error
+          typeof error === 'object' &&
+          'message' in error
           ? String(error.message)
           : "Unable to delete support ticket."
       );
@@ -200,7 +200,9 @@ function ViewTicketPage() {
                     ? "info"
                     : ticket.status === "In Progress"
                       ? "warning"
-                      : "success"
+                      : ticket.status === "Closed"
+                        ? "error"
+                        : "success"
                 }
               />
 
@@ -230,18 +232,24 @@ function ViewTicketPage() {
 
             <Mui.Button
               variant="contained"
-              color="error"
-              disabled={deleting}
-              onClick={() => setDialogOpen(true)}
-            >
-              Delete Ticket
+              color={
+                ticket.status === "Open"
+                  ? "info"
+                  : ticket.status === "In Progress"
+                    ? "warning"
+                    : ticket.status === "Closed"
+                      ? "error"
+                      : "success"
+              }
+              >
             </Mui.Button>
 
-          </div>
+        </div>
 
-        </>
+    </>
 
-      )}
+  )
+}
 
       <Mui.Button
         variant="outlined"
@@ -326,7 +334,7 @@ function ViewTicketPage() {
 
       </Mui.Snackbar>
 
-    </div>
+    </div >
   );
 }
 

@@ -85,8 +85,8 @@ function TicketListPage() {
 
         setErrorMessage(
           error &&
-          typeof error === 'object' &&
-          'message' in error
+            typeof error === 'object' &&
+            'message' in error
             ? String(error.message)
             : "Unable to retrieve support tickets."
         );
@@ -152,7 +152,9 @@ function TicketListPage() {
               ? "info"
               : ticket.status === "In Progress"
                 ? "warning"
-                : "success"
+                : ticket.status === "Closed"
+                  ? "error"
+                  : "success"
           }
         />
 
