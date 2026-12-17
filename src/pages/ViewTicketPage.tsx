@@ -232,24 +232,19 @@ function ViewTicketPage() {
 
             <Mui.Button
               variant="contained"
-              color={
-                ticket.status === "Open"
-                  ? "info"
-                  : ticket.status === "In Progress"
-                    ? "warning"
-                    : ticket.status === "Closed"
-                      ? "error"
-                      : "success"
-              }
-              >
+              color="error"
+              onClick={() => setDialogOpen(true)}
+              disabled={deleting}
+            >
+              Delete Ticket
             </Mui.Button>
 
-        </div>
+          </div>
 
-    </>
+        </>
 
-  )
-}
+      )
+      }
 
       <Mui.Button
         variant="outlined"
